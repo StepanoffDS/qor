@@ -1,0 +1,11 @@
+# vacancy.md
+__pycache__/
+*.py[cod]
+*.sqlite3
+.pytest_cache/
+.venv/
+backend/.env
+frontend/node_modules/
+frontend/dist/
+frontend/openapi.yaml
+.DS_Store

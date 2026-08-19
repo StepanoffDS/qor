@@ -1,0 +1,21 @@
+:root { color: #172033; background: #f5f7fb; font-family: Inter, ui-sans-serif, system-ui, sans-serif; }
+body { margin: 0; min-width: 320px; }
+.page-shell { width: min(1120px, calc(100% - 32px)); margin: 0 auto; }
+.page-heading { display: flex; align-items: flex-start; justify-content: space-between; gap: 20px; }
+.album-card-header, .tracks-card-header { padding-bottom: 12px; }
+.album-form-fields { padding-top: 0; }
+.album-form-actions { border-top: 1px solid rgba(0, 0, 0, 0.08); }
+.album-submit { min-width: 140px; }
+.track-add-section { background: #f8fafc; }
+.track-add-heading { margin-bottom: 12px; }
+.track-add-button { min-height: 40px; }
+.track-list > .q-item { border-bottom: 1px solid rgba(0, 0, 0, 0.12); }
+.track-list > .q-item:last-child { border-bottom: 0; }
+.track-handle { cursor: grab; }
+.track-handle:active { cursor: grabbing; }
+.track-ghost { opacity: 0.45; background: #e8eefb; }
+@media (max-width: 640px) {
+  .page-heading { align-items: stretch; flex-direction: column; }
+  .album-form-actions { justify-content: stretch; }
+  .album-submit { width: 100%; }
+}

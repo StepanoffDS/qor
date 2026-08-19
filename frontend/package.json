@@ -1,0 +1,32 @@
+{
+  "name": "music-catalog-frontend",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "generate:types": "python3 ../backend/manage.py spectacular --file openapi.yaml && openapi-typescript openapi.yaml -o src/shared/api/generated.ts",
+    "check:generated": "python3 ../backend/manage.py spectacular --file openapi.yaml && openapi-typescript openapi.yaml -o src/shared/api/generated.ts --check",
+    "test": "vitest run",
+    "typecheck": "vue-tsc --noEmit",
+    "build": "npm run typecheck && vite build"
+  },
+  "dependencies": {
+    "@quasar/extras": "^2.0.3",
+    "@tanstack/vue-query": "^5.101.4",
+    "quasar": "^2.25.0",
+    "vue": "^3.5.13",
+    "vue-draggable-next": "^2.3.0",
+    "vue-router": "^4.5.0"
+  },
+  "devDependencies": {
+    "@quasar/vite-plugin": "^1.11.0",
+    "@vitejs/plugin-vue": "^6.0.0",
+    "openapi-typescript": "^7.10.1",
+    "sass-embedded": "^1.102.0",
+    "typescript": "^5.9.3",
+    "vite": "^7.1.7",
+    "vitest": "^3.2.4",
+    "vue-tsc": "^3.0.6"
+  }
+}
